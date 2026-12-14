@@ -270,11 +270,11 @@
 				},
 				{
 					"fluid": {
-						"max": "40px",
+						"max": "35px",
 						"min": "30px"
 					},
 					"name": "Heading 3",
-					"size": "40px",
+					"size": "35px",
 					"slug": "heading-3"
 				},
 				{
