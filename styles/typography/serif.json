@@ -52,15 +52,10 @@
 					"fontFamily": "inherit",
 					"letterSpacing": "0px"
 				}
-			},
-			"link": {
-				"color": {
-					"text": "inherit"
-				}
 			}
 		},
 		"typography": {
-			"fontFamily": "var(--wp--preset--font-family--default)",
+			"fontFamily": "var(--wp--preset--font-family--default-serif)",
 			"fontWeight": "400"
 		}
 	}
