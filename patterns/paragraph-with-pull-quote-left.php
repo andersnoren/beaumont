@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Paragraph with a pull quote aligned to the left.
+ * Title: Paragraph with pull quote on the left
  * Slug: beaumont/paragraph-with-pull-quote-left
+ * Description: A paragraph with a pull quote floated to the left of it.
  * Categories: beaumont
  */
 ?>
@@ -11,7 +12,7 @@
 	<figure class="wp-block-pullquote alignleft has-text-align-left has-extra-large-font-size"
 		style="letter-spacing:-0.01em">
 		<blockquote>
-			<p><em><em>"He had been looking for an honestly haunted house all his life."</em></em></p>
+			<p><em><?php echo esc_html_x( '“Every house has a story it would rather not tell.”', 'Pull quote pattern', 'beaumont' ); ?></em></p>
 		</blockquote>
 	</figure>
 	<!-- /wp:pullquote -->
@@ -19,10 +20,7 @@
 	<!-- wp:group {"layout":{"inherit":true}} -->
 	<div class="wp-block-group">
 		<!-- wp:paragraph -->
-		<p>Dr. Montague was forced to engage assistants. Perhaps the leisurely ways of Victorian life lent themselves
-			more agreeably to the devices of psychic investigation, or perhaps the painstaking documentation of
-			phenomena has largely gone out as a means of determining actuality; at any rate, Dr. Montague had not only
-			to engage assistants but to search for them.</p>
+		<p><?php echo esc_html_x( 'Margaret had answered the advertisement on a whim, the way she did most things that autumn: a month in an old house by the sea, room and board included, in exchange for help cataloging a library no one had opened in decades. Only when she arrived, with the fog already settling over the drive, did she wonder why the owner had needed to place the advertisement three times.', 'Paragraph with pull quote pattern', 'beaumont' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

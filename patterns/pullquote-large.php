@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Large pullquote.
+ * Title: Large pull quote
  * Slug: beaumont/pullquote-large
+ * Description: A large pull quote on a full-width background in the foreground color.
  * Categories: beaumont
  */
 ?>
@@ -15,7 +16,7 @@
 			<figure class="wp-block-pullquote has-huge-font-size"
 				style="font-style:normal;font-weight:400;letter-spacing:-0.01em">
 				<blockquote>
-					<p><em>”That changed my life as an artist. It was the most stirring thing that I’ve ever seen.”</em></p>
+					<p><em><?php echo esc_html_x( '“I read it in one sitting, with every light in the house turned on.”', 'Large pull quote pattern', 'beaumont' ); ?></em></p>
 				</blockquote>
 			</figure>
 			<!-- /wp:pullquote -->

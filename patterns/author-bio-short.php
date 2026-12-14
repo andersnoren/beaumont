@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Short author bio.
+ * Title: Short author bio
  * Slug: beaumont/author-bio-short
+ * Description: An author portrait next to a short bio and a button, on a white background.
  * Categories: beaumont
  */
 ?>
@@ -12,18 +13,17 @@
 			alt="" /></figure>
 	<div class="wp-block-media-text__content">
 		<!-- wp:heading {"textAlign":"center","fontSize":"heading-5"} -->
-		<h2 class="has-text-align-center has-heading-5-font-size">About the Author</h2>
+		<h2 class="has-text-align-center has-heading-5-font-size"><?php echo esc_html_x( 'About the Author', 'Author bio heading', 'beaumont' ); ?></h2>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph {"align":"center"} -->
-		<p class="has-text-align-center">Shirley Beaumont is an american author of horror, thriller, supernatural and crime
-			novels from Derry, Maine.</p>
+		<p class="has-text-align-center"><?php echo esc_html_x( 'Shirley Beaumont is an American author of horror, thriller and crime novels from the coast of Maine.', 'Short author bio pattern', 'beaumont' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 		<div class="wp-block-buttons">
 			<!-- wp:button {"className":"is-style-fill"} -->
-			<div class="wp-block-button is-style-fill"><a class="wp-block-button__link" href="#">Read More</a></div>
+			<div class="wp-block-button is-style-fill"><a class="wp-block-button__link" href="#"><?php echo esc_html_x( 'Read more', 'Short author bio button', 'beaumont' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->

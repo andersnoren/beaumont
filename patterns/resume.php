@@ -1,11 +1,11 @@
 <?php
 /**
- * Title: Résumé.
+ * Title: Résumé
  * Slug: beaumont/resume
+ * Description: A résumé with a summary, employment, education and contact details, separated by diamond separators.
  * Categories: beaumont
  */
 ?>
-
 <!-- wp:separator {"align":"wide","className":"is-style-beaumont-diamond-wide"} -->
 <hr class="wp-block-separator alignwide has-alpha-channel-opacity is-style-beaumont-diamond-wide" />
 <!-- /wp:separator -->
@@ -15,7 +15,7 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:heading {"fontSize":"heading-5"} -->
-		<h2 class="has-heading-5-font-size">Summary</h2>
+		<h2 class="has-heading-5-font-size"><?php echo esc_html_x( 'Summary', 'Résumé heading', 'beaumont' ); ?></h2>
 		<!-- /wp:heading -->
 	</div>
 	<!-- /wp:column -->
@@ -23,10 +23,7 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:paragraph -->
-		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
-			dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-			ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-			nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+		<p><?php echo esc_html_x( 'Novelist and short story writer with fifteen years of experience in horror and crime fiction, and a background in local journalism. At home on deadline, in front of a classroom, and at the back of a bookstore with a microphone.', 'Résumé pattern', 'beaumont' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:column -->
@@ -42,7 +39,7 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:heading {"fontSize":"heading-5"} -->
-		<h2 class="has-heading-5-font-size">Employment</h2>
+		<h2 class="has-heading-5-font-size"><?php echo esc_html_x( 'Employment', 'Résumé heading', 'beaumont' ); ?></h2>
 		<!-- /wp:heading -->
 	</div>
 	<!-- /wp:column -->
@@ -50,14 +47,14 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:paragraph -->
-		<p><strong>Sed ut perspiciatis unde omnis</strong><br><em>Lorem Ipsum Inc., 2016-2017</em></p>
+		<p><strong><?php echo esc_html_x( 'Novelist', 'Résumé pattern', 'beaumont' ); ?></strong><br><em><?php echo esc_html_x( 'Self-employed, 2014–present', 'Résumé pattern', 'beaumont' ); ?></em></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list -->
 		<ul>
-			<li>Accusantium doloremque laudantium</li>
-			<li>Dignissimos ducimus qui blanditiis praesentium voluptatum</li>
-			<li>Veritatis et quasi architecto beatae vitae dicta sunt explicabo</li>
+			<li><?php echo esc_html_x( 'Six novels and two collections of short stories', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'Readings and book tours across the United States and Canada', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'Workshops on writing suspense for libraries and schools', 'Résumé pattern', 'beaumont' ); ?></li>
 		</ul>
 		<!-- /wp:list -->
 
@@ -67,14 +64,14 @@
 		<!-- /wp:separator -->
 
 		<!-- wp:paragraph -->
-		<p><strong>Ut enim ad minim veniam</strong><br><em>Dolor Sit Amet &amp; Associates, 2015-2015</em></p>
+		<p><strong><?php echo esc_html_x( 'Staff Writer', 'Résumé pattern', 'beaumont' ); ?></strong><br><em><?php echo esc_html_x( 'The Coastal Ledger, 2009–2014', 'Résumé pattern', 'beaumont' ); ?></em></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list -->
 		<ul>
-			<li>Similique sunt in culpa qui officia deserunt mollitia animi</li>
-			<li>Totam rem aperiam, eaque ipsa quae ab illo inventore</li>
-			<li>Veritatis et quasi architecto beatae vitae dicta sunt explicabo</li>
+			<li><?php echo esc_html_x( 'Local news and court reporting', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'A weekly column on the history of the county', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'Editor of the paper’s yearly short fiction supplement', 'Résumé pattern', 'beaumont' ); ?></li>
 		</ul>
 		<!-- /wp:list -->
 
@@ -84,60 +81,13 @@
 		<!-- /wp:separator -->
 
 		<!-- wp:paragraph -->
-		<p><strong>Duis aute irure dolor in</strong><br><em>Iste Natus Error, 2014-2014</em></p>
+		<p><strong><?php echo esc_html_x( 'Copy Editor', 'Résumé pattern', 'beaumont' ); ?></strong><br><em><?php echo esc_html_x( 'Harbor Light Press, 2007–2009', 'Résumé pattern', 'beaumont' ); ?></em></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list -->
 		<ul>
-			<li>Veritatis et quasi architecto beatae vitae dicta sunt explicabo</li>
-			<li>Totam rem aperiam, eaque ipsa quae ab illo inventore</li>
-		</ul>
-		<!-- /wp:list -->
-	</div>
-	<!-- /wp:column -->
-</div>
-<!-- /wp:columns -->
-
-<!-- wp:separator {"align":"wide","className":"is-style-beaumont-diamond-wide"} -->
-<hr class="wp-block-separator alignwide has-alpha-channel-opacity is-style-beaumont-diamond-wide" />
-<!-- /wp:separator -->
-
-<!-- wp:columns {"align":"wide"} -->
-<div class="wp-block-columns alignwide">
-	<!-- wp:column -->
-	<div class="wp-block-column">
-		<!-- wp:heading {"fontSize":"heading-5"} -->
-		<h2 class="has-heading-5-font-size">Education</h2>
-		<!-- /wp:heading -->
-	</div>
-	<!-- /wp:column -->
-
-	<!-- wp:column -->
-	<div class="wp-block-column">
-		<!-- wp:paragraph -->
-		<p><strong>Sed ut perspiciatis unde omnis</strong><br><em>Iste natus error sit voluptatem</em></p>
-		<!-- /wp:paragraph -->
-
-		<!-- wp:list -->
-		<ul>
-			<li>Totam rem aperiam, eaque ipsa quae ab illo inventore</li>
-			<li>University of Lorem Ipsum, 2012-2015</li>
-		</ul>
-		<!-- /wp:list -->
-
-		<!-- wp:separator {"backgroundColor":"secondary","className":"is-style-dots"} -->
-		<hr
-			class="wp-block-separator has-text-color has-secondary-color has-alpha-channel-opacity has-secondary-background-color has-background is-style-dots" />
-		<!-- /wp:separator -->
-
-		<!-- wp:paragraph -->
-		<p><strong>Sed ut perspiciatis unde omnis</strong><br><em>Iste natus error sit voluptatem</em></p>
-		<!-- /wp:paragraph -->
-
-		<!-- wp:list -->
-		<ul>
-			<li>Accusantium doloremque laudantium</li>
-			<li>Veritatis et Quasi Business School, 2011-2011</li>
+			<li><?php echo esc_html_x( 'Copyediting and proofreading for a small literary publisher', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'First reader for the fiction submissions', 'Résumé pattern', 'beaumont' ); ?></li>
 		</ul>
 		<!-- /wp:list -->
 	</div>
@@ -154,7 +104,7 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:heading {"fontSize":"heading-5"} -->
-		<h2 class="has-heading-5-font-size">Contact</h2>
+		<h2 class="has-heading-5-font-size"><?php echo esc_html_x( 'Education', 'Résumé heading', 'beaumont' ); ?></h2>
 		<!-- /wp:heading -->
 	</div>
 	<!-- /wp:column -->
@@ -162,15 +112,61 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:paragraph -->
-		<p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit? Sed quia consequuntur magni
-			dolores eos qui ratione voluptatem sequi nesciunt.</p>
+		<p><strong><?php echo esc_html_x( 'Master of Fine Arts, Creative Writing', 'Résumé pattern', 'beaumont' ); ?></strong><br><em><?php echo esc_html_x( 'University of Maine, 2005–2007', 'Résumé pattern', 'beaumont' ); ?></em></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list -->
 		<ul>
-			<li><a href="#">Email</a></li>
-			<li><a href="#">Twitter</a></li>
-			<li><a href="#">LinkedIn</a></li>
+			<li><?php echo esc_html_x( 'Thesis: a collection of linked ghost stories', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'Teaching assistant in introductory fiction', 'Résumé pattern', 'beaumont' ); ?></li>
+		</ul>
+		<!-- /wp:list -->
+
+		<!-- wp:separator {"backgroundColor":"secondary","className":"is-style-dots"} -->
+		<hr
+			class="wp-block-separator has-text-color has-secondary-color has-alpha-channel-opacity has-secondary-background-color has-background is-style-dots" />
+		<!-- /wp:separator -->
+
+		<!-- wp:paragraph -->
+		<p><strong><?php echo esc_html_x( 'Bachelor of Arts, English', 'Résumé pattern', 'beaumont' ); ?></strong><br><em><?php echo esc_html_x( 'University of Maine, 2001–2005', 'Résumé pattern', 'beaumont' ); ?></em></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:list -->
+		<ul>
+			<li><?php echo esc_html_x( 'Minor in history', 'Résumé pattern', 'beaumont' ); ?></li>
+			<li><?php echo esc_html_x( 'Fiction editor of the student literary magazine', 'Résumé pattern', 'beaumont' ); ?></li>
+		</ul>
+		<!-- /wp:list -->
+	</div>
+	<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+
+<!-- wp:separator {"align":"wide","className":"is-style-beaumont-diamond-wide"} -->
+<hr class="wp-block-separator alignwide has-alpha-channel-opacity is-style-beaumont-diamond-wide" />
+<!-- /wp:separator -->
+
+<!-- wp:columns {"align":"wide"} -->
+<div class="wp-block-columns alignwide">
+	<!-- wp:column -->
+	<div class="wp-block-column">
+		<!-- wp:heading {"fontSize":"heading-5"} -->
+		<h2 class="has-heading-5-font-size"><?php echo esc_html_x( 'Contact', 'Résumé heading', 'beaumont' ); ?></h2>
+		<!-- /wp:heading -->
+	</div>
+	<!-- /wp:column -->
+
+	<!-- wp:column -->
+	<div class="wp-block-column">
+		<!-- wp:paragraph -->
+		<p><?php echo esc_html_x( 'For readings, workshops and interviews, get in touch by email. I answer within a week, unless I’m on deadline.', 'Résumé pattern', 'beaumont' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:list -->
+		<ul>
+			<li><a href="#"><?php echo esc_html_x( 'Email', 'Résumé contact link', 'beaumont' ); ?></a></li>
+			<li><a href="#"><?php echo esc_html_x( 'Bluesky', 'Résumé contact link', 'beaumont' ); ?></a></li>
+			<li><a href="#"><?php echo esc_html_x( 'LinkedIn', 'Résumé contact link', 'beaumont' ); ?></a></li>
 		</ul>
 		<!-- /wp:list -->
 	</div>

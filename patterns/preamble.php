@@ -1,15 +1,15 @@
 <?php
 /**
- * Title: Preamble with a separator.
+ * Title: Preamble with separator
  * Slug: beaumont/preamble
+ * Description: A large, centered introduction followed by a diamond separator.
  * Categories: beaumont
  */
 ?>
 <!-- wp:group {"align":"wide","layout":{"type":"default","contentSize":"746px"}} -->
 <div class="wp-block-group alignwide">
 	<!-- wp:paragraph {"align":"center","fontSize":"extra-large"} -->
-	<p class="has-text-align-center has-extra-large-font-size">No live organism can continue for long to exist sanely
-		under conditions of absolute reality; even larks and katydids are supposed, by some, to dream.</p>
+	<p class="has-text-align-center has-extra-large-font-size"><?php echo esc_html_x( 'Some stories are told to keep the dark away. The best ones invite it in, pull up a chair, and ask it to stay a while.', 'Preamble pattern', 'beaumont' ); ?></p>
 	<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

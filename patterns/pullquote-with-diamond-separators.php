@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Wide pullquote with diamond separators.
+ * Title: Pull quote with diamond separators
  * Slug: beaumont/pullquote-with-diamond-separators
+ * Description: A wide pull quote between two diamond separators.
  * Categories: beaumont
  */
 ?>
@@ -16,7 +17,7 @@
 		<!-- wp:pullquote {"style":{"typography":{"letterSpacing":"-0.01em"}}} -->
 		<figure class="wp-block-pullquote" style="letter-spacing:-0.01em">
 			<blockquote>
-				<p><em>"Whatever walked there, walked alone."</em></p>
+				<p><em><?php echo esc_html_x( '“Nothing in the house had moved. That was what frightened her.”', 'Pull quote pattern', 'beaumont' ); ?></em></p>
 			</blockquote>
 		</figure>
 		<!-- /wp:pullquote -->
