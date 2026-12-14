@@ -2,12 +2,12 @@
 /**
  * Title: Short author bio
  * Slug: beaumont/author-bio-short
- * Description: An author portrait next to a short bio and a button, on a white background.
+ * Description: An author portrait next to a short bio and a button, framed by a thin border.
  * Categories: beaumont
  */
 ?>
-<!-- wp:media-text {"mediaType":"image","backgroundColor":"white"} -->
-<div class="wp-block-media-text alignwide is-stacked-on-mobile has-white-background-color has-background">
+<!-- wp:media-text {"mediaType":"image","borderColor":"secondary","style":{"border":{"width":"1px"}}} -->
+<div class="wp-block-media-text alignwide is-stacked-on-mobile has-border-color has-secondary-border-color" style="border-width:1px">
 	<figure class="wp-block-media-text__media"><img
 			src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/illustrations/author.png"
 			alt="" /></figure>
