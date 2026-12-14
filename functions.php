@@ -94,9 +94,20 @@ function beaumont_register_block_bindings() {
 		'get_value_callback' => 'beaumont_copyright_year_binding',
 	) );
 
+	// Blog title: the title of the posts page, used as the heading of the blog when the front page is static.
+	register_block_bindings_source( 'beaumont/blog-title', array(
+		'label'              => esc_html__( 'Blog title', 'beaumont' ),
+		'get_value_callback' => 'beaumont_blog_title_binding',
+	) );
+
 }
 add_action( 'init', 'beaumont_register_block_bindings' );
 
 function beaumont_copyright_year_binding() {
 	return '© ' . wp_date( 'Y' );
+}
+
+function beaumont_blog_title_binding() {
+	$posts_page = (int) get_option( 'page_for_posts' );
+	return $posts_page ? esc_html( get_the_title( $posts_page ) ) : esc_html__( 'Blog', 'beaumont' );
 }

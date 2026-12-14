@@ -1,5 +1,13 @@
 <!-- wp:template-part {"slug":"header","tagName":"header","className":"site-header","layout":{"inherit":true}} /-->
 
-<!-- wp:template-part {"slug":"loop"} /-->
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"},"blockGap":"var:preset|spacing|80"}},"layout":{"inherit":false}} -->
+<main class="wp-block-group" style="margin-top:0px;margin-bottom:0px"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"24px"}}} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"textAlign":"center","level":1,"metadata":{"bindings":{"content":{"source":"beaumont/blog-title"}}}} -->
+<h1 class="wp-block-heading has-text-align-center">Blog</h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"loop"} /--></main>
+<!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer","className":"site-footer"} /-->
