@@ -151,7 +151,7 @@
 							"fontFamily": "STIX Two Text",
 							"fontStretch": "normal",
 							"fontStyle": "italic",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"src": [
 								"file:./assets/fonts/stix-two-text/STIXTwoText-Italic-VariableFont_wght.woff2"
 							]
@@ -160,7 +160,7 @@
 							"fontFamily": "STIX Two Text",
 							"fontStretch": "normal",
 							"fontStyle": "normal",
-							"fontWeight": "100 900",
+							"fontWeight": "400 700",
 							"src": [
 								"file:./assets/fonts/stix-two-text/STIXTwoText-VariableFont_wght.woff2"
 							]
