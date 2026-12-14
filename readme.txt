@@ -60,6 +60,26 @@ Source: https://svgsilh.com/image/1299051.html
 
 == Changelog ==
 
+Version 1.1.0 (2026-12-14)
+-------------------------
+- Beaumont now requires WordPress 6.6 and PHP 7.2, and is tested with WordPress 7.2.
+- Split the style variations into eight color palettes and two font settings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
+- Fixed the Only Serif font setting, which used the browser’s default font instead of STIX Two Text, and made it show up with the typography presets in the Site Editor.
+- Added the seven blog layouts as patterns for the Query Loop block, so you can switch layouts with “Change design”.
+- Reworked the block patterns with original copy, translatable text and descriptions. The résumé links to Bluesky instead of Twitter, and the short author bio has a border instead of a white background, so it works with the dark color palettes.
+- Reduced the largest size of Heading 3, which was larger than Heading 2 on wider screens, and matched the base size of Heading 2 to its largest size.
+- Restored the search field’s even background color, after a change in WordPress added a white background to it.
+- Changes to templates and template parts, on sites where they haven’t been modified in the Site Editor:
+	- Made the text in the front page, the 404 page, the search form, the footer and the post categories translatable, with no visual change.
+	- The copyright year in the footer now updates automatically, through a block binding.
+	- Removed the placeholder links in the header menu, so it shows the site’s own menu or pages.
+	- Added a “Search results” heading above the search field on the search results page.
+	- The blog page, when the front page is static, now has a heading with the page’s title and a main landmark.
+	- The Excerpt blog layout uses H2s for post titles, at the same size as before, and the Grid with Cover Images layout no longer adds a second main landmark.
+- Registered the real weight range of STIX Two Text, with no visual change.
+- Added the block-patterns, style-variations, template-editing and full-width-template tags.
+- Updated the license header and the stylesheet version.
+
 Version 1.0.0 (2026-11-03)
 -------------------------
 - Beaumont is now version 1.0.0, reflecting its status as a stable theme. No breaking changes.
@@ -164,6 +184,9 @@ Version 0.1 (2022-09-12)
 
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Requires WordPress 6.6. Separate color palettes and font settings, blog layouts as Query Loop patterns, reworked patterns and translatable templates. Sites keep their chosen style.
 
 = 1.0.0 =
 Tested with WordPress 7.1. Beaumont is now version 1.0.0, reflecting its status as a stable theme. No breaking changes.
