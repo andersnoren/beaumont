@@ -79,3 +79,24 @@ function beaumont_register_block_styles() {
 	
 }
 add_action( 'init', 'beaumont_register_block_styles' );
+
+
+/*	-----------------------------------------------------------------------------------------------
+	BLOCK BINDINGS
+	Register theme specific block binding sources.
+--------------------------------------------------------------------------------------------------- */
+
+function beaumont_register_block_bindings() {
+
+	// Copyright year: "© 2026" in the footer, updated every year.
+	register_block_bindings_source( 'beaumont/copyright-year', array(
+		'label'              => esc_html__( 'Copyright year', 'beaumont' ),
+		'get_value_callback' => 'beaumont_copyright_year_binding',
+	) );
+
+}
+add_action( 'init', 'beaumont_register_block_bindings' );
+
+function beaumont_copyright_year_binding() {
+	return '© ' . wp_date( 'Y' );
+}
