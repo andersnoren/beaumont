@@ -1,7 +1,11 @@
 <!-- wp:template-part {"slug":"header","tagName":"header","className":"site-header"} /-->
 
 <!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"},"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained"}} -->
-<main class="wp-block-group" style="margin-top:0px;margin-bottom:0px"><!-- wp:pattern {"slug":"beaumont/hidden-search-form"} /-->
+<main class="wp-block-group" style="margin-top:0px;margin-bottom:0px"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide"><!-- wp:query-title {"type":"search","textAlign":"center","showSearchTerm":false} /-->
+
+<!-- wp:pattern {"slug":"beaumont/hidden-search-form"} /--></div>
+<!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"loop"} /--></main>
 <!-- /wp:group -->
