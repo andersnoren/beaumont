@@ -9,7 +9,7 @@
 [![Demo](https://img.shields.io/badge/demo-beaumont.andersnoren.se-1f1f1f)](https://beaumont.andersnoren.se)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=beaumont)
 
-Beaumont is a simple block theme for your words. It includes a handful of block patterns to help you create beautiful layouts, ten different theme styles to choose from, and seven different layouts for the blog archive.
+Beaumont is a simple block theme for your words. It includes a handful of block patterns to help you create beautiful layouts, eight color palettes and two font settings to mix and match, and seven different layouts for the blog archive.
 
 ![Beaumont](https://github.com/andersnoren/beaumont/blob/main/screenshot.png)
 

@@ -13,7 +13,7 @@ A simple block theme for your words.
 
 == Description ==
 
-Beaumont is a simple block theme for your words. It includes a handful of block patterns to help you create beautiful layouts, ten different theme styles to choose from, and seven different layouts for the blog archive. Demo: https://beaumont.andersnoren.se
+Beaumont is a simple block theme for your words. It includes a handful of block patterns to help you create beautiful layouts, eight color palettes and two font settings to mix and match, and seven different layouts for the blog archive. Demo: https://beaumont.andersnoren.se
 
 
 == Installation ==
