@@ -348,6 +348,10 @@ blockquote cite {
 
 /* SETTING: BUTTON INSIDE */
 
+.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+	background-color: transparent;
+}
+
 .wp-block-search__button-inside .wp-block-search__inside-wrapper,
 .wp-block-search__button-inside .wp-block-search__input {
 	box-sizing: border-box;
